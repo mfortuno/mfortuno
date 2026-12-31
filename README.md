@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Mike Fortuno
 
-<!--
-**mfortuno/mfortuno** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer in Tempe, Arizona, with about 10 years in software,
+mostly Java back-end and platform work on Google Cloud.
 
-Here are some ideas to get you started:
+- Co-conceived an MCP server at a hackathon that went on to production
+- Comfortable on the product side too: backlog management, writing
+  tickets and coordinating delivery (CSPO)
+- Before software, I worked in video editing, motion graphics and animation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Currently:** building a blackjack strategy trainer and practicing Kafka.
+
+Most of my repositories are private practice projects and experiments.
